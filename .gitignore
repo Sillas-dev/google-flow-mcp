@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+# Local Chrome profile / session state (cookies, URLs)
+.flow-profile/
+.flow-state/
+.flow-tmp/
+# User media and projects (data, not tool code)
+projects/
+# Local agent memory, personal settings and machine-specific MCP config
+.sc-memory/
+.claude/
+.mcp.json
+graphify-out/
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.webp

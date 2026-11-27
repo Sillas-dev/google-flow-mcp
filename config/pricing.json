@@ -1,0 +1,17 @@
+{
+  "verifiedAt": "2026-11-26",
+  "note": "Créditos por clipe com x1 (lidos na UI do Flow, plano Pro). A cotação real 'A geração vai usar N créditos' multiplica por x2..x4. Imagens: 0. Edite aqui se o Flow mudar os preços e atualize verifiedAt.",
+  "imageCredits": 0,
+  "models": {
+    "omni-1.2-flash": {
+      "360p": { "type": "tiered", "tiers": [{ "upToSec": 10, "perSec": 1 }, { "upToSec": 15, "perSec": 2 }] },
+      "720p": { "type": "tiered", "tiers": [{ "upToSec": 10, "perSec": 3 }, { "upToSec": 15, "perSec": 6 }] }
+    },
+    "omni-1.1-flash": {
+      "720p": { "type": "table", "byDuration": { "4": 7, "6": 10, "8": 12, "10": 15 } }
+    },
+    "veo-3.1-lite": { "any": { "type": "flat", "credits": 10 } },
+    "veo-3.1-fast": { "any": { "type": "flat", "credits": 20 } },
+    "veo-3.1-quality": { "any": { "type": "flat", "credits": 100 } }
+  }
+}

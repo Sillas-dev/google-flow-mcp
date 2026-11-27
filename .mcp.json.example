@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "flow-consistency": {
+      "command": "node",
+      "args": ["/absolute/path/to/google-flow-mcp/dist/index.js"],
+      "cwd": "/absolute/path/to/google-flow-mcp",
+      "env": { "FLOW_PROJECT_URL": "https://flow.google.com/..." }
+    }
+  }
+}
